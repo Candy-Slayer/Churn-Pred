@@ -1,0 +1,28 @@
+{
+  "params": {
+    "model": "forest",
+    "sampler": "tomek",
+    "use_pca": false,
+    "forest_n_estimators": 250,
+    "forest_max_depth": 9,
+    "forest_min_samples_leaf": 17
+  },
+  "threshold": 0.41766490492910113,
+  "min_precision": 0.6,
+  "cv": {
+    "precision": 0.6001131221719457,
+    "recall": 0.6921069797782127,
+    "f1": 0.6428355043926083,
+    "roc_auc": 0.8487565558345043,
+    "pr_auc": 0.6613395859535192,
+    "flagged": 0.30614718614718617
+  },
+  "test": {
+    "precision": 0.5661764705882353,
+    "recall": 0.6875,
+    "f1": 0.6209677419354839,
+    "roc_auc": 0.8398828683834049,
+    "pr_auc": 0.6419640504245089,
+    "flagged": 0.3217665615141956
+  }
+}
